@@ -1,6 +1,6 @@
 # Hi, I'm Basil 👋
 
-**AI/ML Engineer** 🇮🇩 — LLM pipelines, speech recognition, document automation
+**Data Platform Engineer** 🇮🇩 — LLM pipelines, speech recognition, document automation
 
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)

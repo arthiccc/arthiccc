@@ -14,7 +14,6 @@
 - **[arc-doc](https://github.com/arthiccc/arc-doc)** — campus archive with Digital Paper UI, deep search, PDF extraction
 - **[mquickjs](https://github.com/arthiccc/mquickjs)** — tiny JS engine for embedded: 10kB RAM, ES5 strict
 - **[instagram-reels-precision-seek](https://github.com/arthiccc/instagram-reels-precision-seek)** — seek slider for Instagram Reels on web
-- **[soundgasm-dl](https://github.com/arthiccc/soundgasm-dl)** — minimalist audio extraction userscript + Whisper notebook
 - **[gcolab-whisper](https://github.com/arthiccc/gcolab-whisper)** — batch audio transcription via faster-whisper on Colab
 - **[srtplayer](https://github.com/arthiccc/srtplayer)** — local audio player with waveform + SRT subtitle sync
 

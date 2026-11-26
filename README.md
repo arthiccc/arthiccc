@@ -1,23 +1,29 @@
 # Hi, I'm Basil 👋
-
-**backend / data engineer** 🇮🇩 — Building pragmatic tools, automating data pipelines, and optimizing machine learning models to run on constrained budget hardware.
-
+ 
+**backend / data engineer (automation)** · Bekasi, Indonesia 🇮🇩
+ 
+I build data pipelines and automation: scrape → validate → store, REST API integrations, PostgreSQL. I also run speech-to-text models on budget hardware.
+ 
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
-[![ASR](https://img.shields.io/badge/-ASR-4285F4?style=flat-square&logo=google&logoColor=white)]()
-[![NLP](https://img.shields.io/badge/-NLP-9C27B0?style=flat-square&logo=openai&logoColor=white)]()
+[![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://n8n.io/)
+[![REST API](https://img.shields.io/badge/-REST%20API-555555?style=flat-square&logo=fastapi&logoColor=white)]()
+[![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
-[![GPU](https://img.shields.io/badge/-GPU-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://www.nvidia.com/)
-
-## Pinned
-
-- **[arc-doc](https://github.com/arthiccc/arc-doc)** — campus archive with Digital Paper UI, deep search, PDF extraction
-- **[mquickjs](https://github.com/arthiccc/mquickjs)** — tiny JS engine for embedded: 10kB RAM, ES5 strict
-- **[instagram-reels-precision-seek](https://github.com/arthiccc/instagram-reels-precision-seek)** — seek slider for Instagram Reels on web
-- **[gcolab-whisper](https://github.com/arthiccc/gcolab-whisper)** — batch audio transcription via faster-whisper on Colab
-- **[srtplayer](https://github.com/arthiccc/srtplayer)** — local audio player with waveform + SRT subtitle sync
-
+[![ASR](https://img.shields.io/badge/-ASR%20%2F%20Whisper-412991?style=flat-square&logo=openai&logoColor=white)]()
+ 
+## What I've built
+ 
+- **[speech-to-text web app](https://arthiccc-asr-subtitle.hf.space)**: live on Hugging Face Spaces. Python, Gradio, REST API.
+- **multi-API data pipeline**: Python + PostgreSQL, with validation and error handling into structured SQL (private repo).
+- **job-listing pipeline (internship)**: n8n scrape → validate → store, 4,000+ listings.
+- **[gcolab-whisper](https://github.com/arthiccc/gcolab-whisper)**: batch audio transcription with faster-whisper on free Colab GPU.
+- **[arc-doc](https://github.com/arthiccc/arc-doc)**: campus document archive with deep search and automated PDF extraction.
+- **[srtplayer](https://github.com/arthiccc/srtplayer)**: local audio player with waveform and SRT subtitle sync.
+- **[quick-translate](https://github.com/arthiccc/quick-translate)**: Chrome/Brave translation extension using Chrome's built-in AI.
 ## Contact
-
+ 
 - [muhammadantar@gmail.com](mailto:muhammadantar@gmail.com)
-- [github.com/arthiccc](https://github.com/arthiccc)
+- [arthiccc.github.io](https://arthiccc.github.io)
+- [linkedin.com/in/antarbasil](https://www.linkedin.com/in/antarbasil)
+ 

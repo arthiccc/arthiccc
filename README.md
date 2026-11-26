@@ -19,5 +19,5 @@
 
 ## Contact
 
-- [arthic@duck.com](mailto:arthic@duck.com)
+- [muhammadantar@gmail.com](mailto:muhammadantar@gmail.com)
 - [github.com/arthiccc](https://github.com/arthiccc)

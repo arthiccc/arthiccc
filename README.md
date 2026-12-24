@@ -17,6 +17,7 @@ I build data pipelines and automation: scrape → validate → store, REST API i
 ## What I've built
  
 - **[blitzkit-rust](https://github.com/arthiccc/blitzkit-rust)**: every WoT Blitz tank stat, offline, one exe. Rust.
+- **[bg3](https://github.com/arthiccc/bg3)**: offline Baldur's Gate 3 companion that reads your own install: items, quests, maps, builds. Rust.
 - **[speech-to-text web app](https://arthiccc-asr-subtitle.hf.space)**: live on Hugging Face Spaces. Python, Gradio, REST API.
 - **multi-API data pipeline**: Python + PostgreSQL, with validation and error handling into structured SQL (private repo).
 - **job-listing pipeline (internship)**: n8n scrape → validate → store, 4,000+ listings.
